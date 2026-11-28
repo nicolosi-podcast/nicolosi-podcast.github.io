@@ -11,7 +11,6 @@ import json
 import math
 import os
 from pathlib import Path
-import re
 import subprocess
 import uuid
 from urllib.parse import quote
@@ -27,32 +26,15 @@ def inspect_audio(path):
     if len(streams) != 1 or streams[0]['codec_name'] != 'mp3':
         raise ValueError('Expected exactly one MP3 audio stream')
     stream = streams[0]
-    result = subprocess.run([
-        os.environ.get('FFMPEG', 'ffmpeg'), '-hide_banner', '-nostats', '-v', 'info',
-        '-i', str(path), '-map', '0:a:0', '-af',
-        'loudnorm=I=-16:TP=-1:LRA=11:print_format=json', '-f', 'null', '-'],
-        capture_output=True, text=True, encoding='utf-8', errors='replace', check=True)
-    matches = re.findall(r'\{\s*"input_i".*?\}', result.stderr, re.S)
-    if not matches:
-        raise ValueError('FFmpeg did not return loudness measurements')
-    loudness = json.loads(matches[-1])
     bitrate = int(stream.get('bit_rate') or probe['format']['bit_rate'])
-    lufs, peak = float(loudness['input_i']), float(loudness['input_tp'])
-    if not math.isfinite(lufs) or not math.isfinite(peak):
-        raise ValueError('Audio is silent or loudness measurement failed')
     channels = int(stream['channels'])
-    target = -19 if channels == 1 else -16
     warnings = []
-    if abs(lufs - target) > 1:
-        warnings.append(f'LUFS {lufs}: suggested target {target} +/- 1')
-    if peak > -1:
-        warnings.append(f'True peak {peak} dBTP exceeds suggested -1 dBTP')
     if not 64000 <= bitrate <= 320000:
         warnings.append(f'Check bitrate: {bitrate} bit/s')
     digest = hashlib.sha256(path.read_bytes()).hexdigest()
     return {'length': path.stat().st_size,
             'duration': math.ceil(float(probe['format']['duration'])),
-            'sha256': digest, 'audio_check': {'lufs': lufs, 'true_peak_dbtp': peak,
+            'sha256': digest, 'audio_check': {
             'bitrate': bitrate, 'channels': channels}, 'warnings': warnings}
 
 
