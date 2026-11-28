@@ -14,7 +14,7 @@ podcast:
   explicit: false
   feed_url: https://nicolosi-podcast.github.io/feed.xml
   link: https://nicolosi.mave.digital
-  image: https://storage.yandexcloud.net/nicolosi-podcast-media/cover.jpg
+  image: https://storage.yandexcloud.net/nicolosi-podcast-media/cover-web.jpg
   copyright: 2026 © Всё в порядке. Все права защищены.
   owner_email: kalunov@gmail.com
   categories:
@@ -41,7 +41,7 @@ episodes:
   length: 11093063
   duration: 693
   sha256: d718d0f5319e8c5e707e100164e3680d10a1b7fc5e6f7713149e0e58a16a393e
-  image: https://storage.yandexcloud.net/nicolosi-podcast-media/cover.jpg
+  image: https://storage.yandexcloud.net/nicolosi-podcast-media/cover-web.jpg
   link: https://nicolosi.mave.digital/ep-2
   season: 1
   episode: 1
@@ -58,5 +58,5 @@ episodes:
   length: 2881001
   duration: 180
   sha256: 2db3a98ba5f8be55d41d266605e40fd486cb6cfa900885e7507088cf495103f3
-  image: https://storage.yandexcloud.net/nicolosi-podcast-media/cover.jpg
+  image: https://storage.yandexcloud.net/nicolosi-podcast-media/cover-web.jpg
   link: https://nicolosi.mave.digital/ep-1
