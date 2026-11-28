@@ -1,0 +1,50 @@
+name: Validate and publish RSS
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      confirmation:
+        description: 'Type PUBLISH after reviewing the two episodes and feed'
+        required: true
+        type: string
+permissions:
+  contents: read
+concurrency:
+  group: rss-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install PyYAML==6.0.3
+      - run: python generate_rss.py
+      - run: python validate.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: reviewed-feed
+          path: _site/feed.xml
+          retention-days: 7
+      - uses: actions/upload-pages-artifact@v3
+        if: github.event_name == 'workflow_dispatch' && inputs.confirmation == 'PUBLISH' && github.ref == 'refs/heads/main'
+        with:
+          path: _site
+  deploy:
+    if: github.event_name == 'workflow_dispatch' && inputs.confirmation == 'PUBLISH' && github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publish only the generated feed
+        id: deployment
+        uses: actions/deploy-pages@v4
