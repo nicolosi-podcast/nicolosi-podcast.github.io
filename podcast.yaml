@@ -27,24 +27,26 @@ storage:
   bucket: nicolosi-podcast-media
   public_base_url: https://storage.yandexcloud.net/nicolosi-podcast-media
 episodes:
-- guid: a98ae9a7-61f0-4a0b-b308-ff25897607a3
-  title: Плотные слои атмосферы
-  description: '<p>Все только начинается:</p><p>Глупые люди улетают с гибнущей планеты
-    в поисках нового дома. А умный Николай возвращается, чтобы выспаться. Но не успевает
-    даже вздремнуть, как любопытный северный олень превращается в дирижабль и уносит
-    Николая в кругосветное путешествие.</p><p>Присоединяйтесь<b> <a href="https://t.me/chudishe_podcast">к
-    нам в телеграме: Ну, чудище</a></b> - https://t.me/chudishe_podcast</p><p></p>'
-  pub_date: Tue, 03 Feb 2026 10:14:20 GMT
+- title: Все улетели, я один остался
+  description: '<p>Глупые люди улетают с гибнущей планеты в поисках нового дома. А
+    умный Николай возвращается, чтобы выспаться. Но не успевает даже вздремнуть, как
+    любопытный северный олень превращается в дирижабль и уносит Николая в кругосветное
+    путешествие.</p><p>Присоединяйтесь <strong><a href="https://t.me/chudishe_podcast">к
+    нам в телеграме: Ну, чудище</a></strong> — <a href="https://t.me/chudishe_podcast">https://t.me/chudishe_podcast</a></p>'
+  pub_date: Sat, 28 Nov 2026 14:08:04 GMT
   type: full
   explicit: false
-  audio_url: https://storage.yandexcloud.net/nicolosi-podcast-media/s01e01-plotnye-sloi-atmosfery.mp3
-  length: 11093063
-  duration: 693
-  sha256: d718d0f5319e8c5e707e100164e3680d10a1b7fc5e6f7713149e0e58a16a393e
-  image: https://storage.yandexcloud.net/nicolosi-podcast-media/cover-web.jpg
-  link: https://nicolosi.mave.digital/ep-2
   season: 1
   episode: 1
+  guid: 5d029130-59b2-493f-bad5-30f2e5864198
+  image: https://storage.yandexcloud.net/nicolosi-podcast-media/cover-web.jpg
+  audio_url: https://storage.yandexcloud.net/nicolosi-podcast-media/s01e01-vse-uleteli-ya-odin-ostalsya-5d029130.mp3
+  length: 14155231
+  duration: 354
+  sha256: da728de9e5ce25aac4cdedeb51c2b151e9433a736357287823ee38c30087f0fd
+  audio_check:
+    bitrate: 320000
+    channels: 2
 - guid: 2c6766ba-f5fa-48e3-9d1d-746b22cd8c82
   title: INTRO
   description: <p>На Землю летит гигантский метеорит. Планета будет уничтожена. Но
