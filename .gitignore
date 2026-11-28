@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+.env*
+*.mp3
+*.wav
+*.flac
+*.jpg
+*.png
+drafts/
+archive/
+private/
+_site/
+*.log
+*.tmp
+*.lock

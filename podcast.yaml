@@ -1,0 +1,62 @@
+podcast:
+  title: Николай. Запутанная частица
+  description: <p>Люди улетели с Земли строить новую цивилизацию. Цивилизацию без
+    волшебства, а значит - без Николая. Что ждет улетевших, а что - оставшегося в
+    одиночестве Николая?</p><p>"Все в порядке" - наша студия подкастов. Мы  - энтузиасты
+    и выпускаем художественные подкасты во вселенной Озерска. Если вам нравится -
+    подпишитесь на канал и поддержите <a href="https://">нас в Telegram</a></p><p>Когда
+    же новые серии: </p><p></p><ul><li><i>"Чудище, ну ты че?"</i> - производство завершено</li><li><i>"Взрывной
+    папа"</i> -  производство отложено до 2036г.</li><li><i>"Николай. Запутанная частица"</i>
+    - онгоинг now. новые серии раз в месяц</li></ul><p></p>
+  author: Всё в порядке
+  language: ru
+  type: serial
+  explicit: false
+  feed_url: https://nicolosi-podcast.github.io/feed.xml
+  link: https://nicolosi.mave.digital
+  image: https://storage.yandexcloud.net/nicolosi-podcast-media/cover.jpg
+  copyright: 2026 © Всё в порядке. Все права защищены.
+  owner_email: kalunov@gmail.com
+  categories:
+  - Comedy Fiction
+  - Science Fiction
+  - Drama
+storage:
+  endpoint_url: https://storage.yandexcloud.net
+  region: ru-central1
+  bucket: nicolosi-podcast-media
+  public_base_url: https://storage.yandexcloud.net/nicolosi-podcast-media
+episodes:
+- guid: a98ae9a7-61f0-4a0b-b308-ff25897607a3
+  title: Плотные слои атмосферы
+  description: '<p>Все только начинается:</p><p>Глупые люди улетают с гибнущей планеты
+    в поисках нового дома. А умный Николай возвращается, чтобы выспаться. Но не успевает
+    даже вздремнуть, как любопытный северный олень превращается в дирижабль и уносит
+    Николая в кругосветное путешествие.</p><p>Присоединяйтесь<b> <a href="https://t.me/chudishe_podcast">к
+    нам в телеграме: Ну, чудище</a></b> - https://t.me/chudishe_podcast</p><p></p>'
+  pub_date: Tue, 03 Feb 2026 10:14:20 GMT
+  type: full
+  explicit: false
+  audio_url: https://storage.yandexcloud.net/nicolosi-podcast-media/a98ae9a7-61f0-4a0b-b308-ff25897607a3.mp3
+  length: 11093063
+  duration: 693
+  sha256: d718d0f5319e8c5e707e100164e3680d10a1b7fc5e6f7713149e0e58a16a393e
+  image: https://storage.yandexcloud.net/nicolosi-podcast-media/cover.jpg
+  link: https://nicolosi.mave.digital/ep-2
+  season: 1
+  episode: 1
+- guid: 2c6766ba-f5fa-48e3-9d1d-746b22cd8c82
+  title: INTRO
+  description: <p>На Землю летит гигантский метеорит. Планета будет уничтожена. Но
+    люди успели построить космический корабль и спастись. Улетели все, кроме Николая.
+    Ему придется встречать конец света в полном одиночестве. Если, конечно, он опять
+    чего-нибудь не наколдует... Это фикшн подкаст во вселенной Озерска. Телеграм @chudishe_podcast</p><p></p>
+  pub_date: Sat, 10 Jan 2026 15:05:32 GMT
+  type: trailer
+  explicit: false
+  audio_url: https://storage.yandexcloud.net/nicolosi-podcast-media/2c6766ba-f5fa-48e3-9d1d-746b22cd8c82.mp3
+  length: 2881001
+  duration: 180
+  sha256: 2db3a98ba5f8be55d41d266605e40fd486cb6cfa900885e7507088cf495103f3
+  image: https://storage.yandexcloud.net/nicolosi-podcast-media/cover.jpg
+  link: https://nicolosi.mave.digital/ep-1
