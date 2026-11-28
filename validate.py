@@ -37,7 +37,15 @@ def validate(feed, metadata, history, offline=False, full_hash=False):
         require(guid in identities, f'GUID missing in identity history: {guid}')
         identity = identities[guid]
         require(identity['pub_date'] == e['pub_date'], f'Published date changed: {guid}')
-        require(identity['sha256'] == e['sha256'], f'Audio replacement requires a new GUID: {guid}')
+        revisions = identity.get('audio_revisions', [])
+        expected_hash = identity['sha256']
+        for revision in revisions:
+            require(revision.get('user_approved') is True and bool(revision.get('reason')), 'Audio revision needs explicit approval and reason')
+            require(revision.get('previous_sha256') == expected_hash, 'Broken audio revision history')
+            expected_hash = revision['sha256']
+        require(expected_hash == e['sha256'], f'Audio replacement needs explicit approved revision: {guid}')
+        if revisions:
+            require(revisions[-1]['audio_url'] == e['audio_url'], 'Approved revision URL mismatch')
         item = by_guid.get(guid)
         require(item is not None, f'Missing item {guid}')
         require(item.findtext('pubDate') == e['pub_date'], 'Date mismatch')

@@ -7,3 +7,9 @@ a98ae9a7-61f0-4a0b-b308-ff25897607a3:
 5d029130-59b2-493f-bad5-30f2e5864198:
   pub_date: Sat, 28 Nov 2026 14:08:04 GMT
   sha256: da728de9e5ce25aac4cdedeb51c2b151e9433a736357287823ee38c30087f0fd
+  audio_revisions:
+  - previous_sha256: da728de9e5ce25aac4cdedeb51c2b151e9433a736357287823ee38c30087f0fd
+    sha256: fb7716729d4b54132c7e1cd115e10becf1f0ca4b19f2ae6d8d66e2002e030451
+    audio_url: https://storage.yandexcloud.net/nicolosi-podcast-media/s01e01-vse-uleteli-ya-odin-ostalsya-rev-fb7716729d4b.mp3
+    reason: User supplied loudness correction; explicitly approved 2026-11-28
+    user_approved: true

@@ -40,10 +40,10 @@ episodes:
   episode: 1
   guid: 5d029130-59b2-493f-bad5-30f2e5864198
   image: https://storage.yandexcloud.net/nicolosi-podcast-media/cover-web.jpg
-  audio_url: https://storage.yandexcloud.net/nicolosi-podcast-media/s01e01-vse-uleteli-ya-odin-ostalsya-5d029130.mp3
-  length: 14155231
-  duration: 354
-  sha256: da728de9e5ce25aac4cdedeb51c2b151e9433a736357287823ee38c30087f0fd
+  audio_url: https://storage.yandexcloud.net/nicolosi-podcast-media/s01e01-vse-uleteli-ya-odin-ostalsya-rev-fb7716729d4b.mp3
+  length: 14079999
+  duration: 352
+  sha256: fb7716729d4b54132c7e1cd115e10becf1f0ca4b19f2ae6d8d66e2002e030451
   audio_check:
     bitrate: 320000
     channels: 2

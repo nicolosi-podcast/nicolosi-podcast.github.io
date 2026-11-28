@@ -6,6 +6,8 @@
 - Never commit credentials, drafts, audio masters, archives, local logs or unpublished material.
 - YAML contains PUBLIC metadata only. Keep iCloud archive separate from this repository.
 - Preserve every published GUID and publication date. published.yaml is append-only identity history.
+- An explicitly approved audio correction to the same episode preserves GUID/date. Append audio_revisions with previous_sha256, sha256, audio_url, reason and user_approved; never erase original identity or overwrite S3 objects.
+- Do not create publication archives unless the user separately requests one. Do not restore archives the user deleted.
 - INTRO (2c6766ba-f5fa-48e3-9d1d-746b22cd8c82) must remain a trailer.
 - Keep the old episode (a98ae9a7-61f0-4a0b-b308-ff25897607a3) until migration is verified and user approves replacement. Replacement audio gets a new GUID.
 - Never overwrite published S3 object keys. Preserve original bytes; inspect with FFmpeg, never transcode automatically.
