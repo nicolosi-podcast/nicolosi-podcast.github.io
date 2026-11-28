@@ -77,6 +77,7 @@ def generate(data, output):
         add(channel, 'lastBuildDate', episodes[0]['pub_date'])
     for e in episodes:
         item = ET.SubElement(channel, 'item')
+        add(item, f'{{{IT}}}author', p['author'])
         for tag, value in [('title', e['title']), ('description', e['description']), ('pubDate', e['pub_date'])]:
             add(item, tag, value)
         if e.get('link'):
