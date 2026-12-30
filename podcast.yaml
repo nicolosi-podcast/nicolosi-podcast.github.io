@@ -27,6 +27,23 @@ storage:
   bucket: nicolosi-podcast-media
   public_base_url: https://storage.yandexcloud.net/nicolosi-podcast-media
 episodes:
+- title: Оленятина
+  description: '<p>Чтобы догнать межзвёздный корабль, Николаю нужны три книги, ножницы и северный олень. А пока папа решает, на чём лететь, Настя с помощью маркера плодит на корабле странные сущности.</p><p>Присоединяйтесь <strong><a href="https://t.me/chudishe_podcast">к
+    нам в телеграме: Ну, чудище</a></strong> — <a href="https://t.me/chudishe_podcast">https://t.me/chudishe_podcast</a></p>'
+  pub_date: Wed, 30 Dec 2026 12:42:31 GMT
+  type: full
+  explicit: false
+  season: 1
+  episode: 2
+  guid: 7c5e6235-5be3-4a57-9658-157a3492313a
+  image: https://storage.yandexcloud.net/nicolosi-podcast-media/cover-web.jpg
+  audio_url: https://storage.yandexcloud.net/nicolosi-podcast-media/S1E2%20Release%20192.mp3
+  length: 16344292
+  duration: 681
+  sha256: 38e7a834c3f98e7405c0ec44397351700bc91c9055c13705bd5aa741852a5866
+  audio_check:
+    bitrate: 192000
+    channels: 2
 - title: Все улетели, я один остался
   description: '<p>Глупые люди улетают с гибнущей планеты в поисках нового дома. А
     умный Николай возвращается, чтобы выспаться. Но не успевает даже вздремнуть, как
